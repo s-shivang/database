@@ -1,0 +1,10 @@
+# VS Code (contains local SQLTools connection credentials)
+.vscode/
+
+# Environment & logs
+.env
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
