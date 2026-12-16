@@ -17,3 +17,52 @@ CREATE TABLE Employees (
     manager_id INT REFERENCES Employees(employee_id)    
 );
 
+INSERT INTO Employees (
+    firstname,
+    lastname,
+    email,
+    phone,
+    bio,
+    job_title,
+    salary,
+    hire_date,
+    department_id,
+    manager_id
+)
+VALUES
+(
+    'Rahul',
+    'Sharma',
+    'rahul@company.com',
+    '9876543210',
+    'HR department manager',
+    'HR Manager',
+    75000,
+    '2022-01-15',
+    1,
+    NULL
+),
+(
+    'Amit',
+    'Verma',
+    'amit@company.com',
+    '9876543211',
+    'Sales department manager',
+    'Sales Manager',
+    85000,
+    '2021-06-10',
+    2,
+    NULL
+),
+(
+    'Priya',
+    'Singh',
+    'priya@company.com',
+    '9876543212',
+    'Technical department manager',
+    'Technical Manager',
+    100000,
+    '2020-03-20',
+    3,
+    NULL
+);
