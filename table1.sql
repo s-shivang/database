@@ -16,3 +16,4 @@ CREATE TABLE Employees (
     department_id INT  REFERENCES departments(department_id),
     manager_id INT REFERENCES Employees(employee_id)    
 );
+
